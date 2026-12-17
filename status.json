@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T13:50:57Z",
+  "checked_at": "2026-12-17T09:04:03Z",
   "systems": {
     "brisk": {"url": "https://www.brisk-credit.com", "code": 200, "up": true},
     "kito": {"url": "https://www.kitooakhaven.com", "code": 200, "up": true},
